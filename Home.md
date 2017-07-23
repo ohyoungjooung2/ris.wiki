@@ -6,3 +6,7 @@ oyj@oyj-X555QG:~/ris-master$ ./setup
 
 Enjoy!
 
+
+![first](https://github.com/ohyoungjooung2/ris/tree/master/images/first.png)
+![second](https://github.com/ohyoungjooung2/ris/tree/master/images/second.png)
+![third](https://github.com/ohyoungjooung2/ris/tree/master/images/third.png)
